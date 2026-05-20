@@ -1,0 +1,1 @@
+A Movie Management System developed in C++ using Singly and Doubly Linked Lists. This project allows users to add, delete, search, display, and manage movie reviews efficiently. It demonstrates Data Structures concepts such as traversal, insertion, deletion, reversing lists, and dynamic memory management.
